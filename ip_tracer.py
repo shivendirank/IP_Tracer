@@ -31,6 +31,6 @@ def check_abuseipdb(ip):
     response.raise_for_status()
     return response.json()["data"]
 
-print(check_abuseipdb("8.8.8.8"))
 
 
+def verdict(score):
