@@ -32,5 +32,12 @@ def check_abuseipdb(ip):
     return response.json()["data"]
 
 
-
 def verdict(score):
+    if score >= 85: 
+        return "LIKELY MALICIOUS"
+    elif score >= 45:
+        return "SUSPICIOUS"
+    else: 
+        return "PROBABLY CLEAN"
+
+print(verdict(90), verdict(50), verdict(0))
